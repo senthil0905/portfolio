@@ -2,7 +2,7 @@
 
 Welcome to my personal developer portfolio! This website showcases my projects, skills, and journey as a Computer Science Engineering student passionate about building scalable web applications.
 
-🔗 **Live Portfolio:** _add your Vercel URL here_
+🔗 **Live Portfolio:** [portfolio-ivory-nine-i80iddr7aw.vercel.app](https://portfolio-ivory-nine-i80iddr7aw.vercel.app)
 
 ---
 
