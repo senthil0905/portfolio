@@ -5,32 +5,36 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
+    <title>Senthil | CSE Student Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/51309e906d.js" crossorigin="anonymous"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <div id="header">
         <div class="container">
             <nav>
-                <img src="images/logo.png" class="logo">
+                <div class="logo-container">
+                    <span class="logo-text">Senthil</span>
+                </div>
                 <ul id="sidemenu">
                     <li><a href="#header">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#internship">Internship & Hackathon Projects</a></li>
-                    <li><a href="#project"> My Projects</a></li>
+                    <li><a href="#project">My Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                     <i class="fas fa-times" onclick="closemenu()"></i>
                 </ul>
                 <i class="fas fa-bars" onclick="openmenu()"></i>
             </nav>
             <div class="header-text">
-                <h1>Hi, I am <br><span>Rahul Prasad </span>from<br>Kolkata, West Bengal</h1>
+                <h1>Hi, I am <br><span>Senthil</span></h1>
                 <br>
-                <h3>B.Tech CSE (AI & ML)<br>Graduate | CGPA: 8.94 @Brainware University<br>Barasat, Kolkata.</h3>
+                <h3>B.E CSE | 3rd Year<br>CGPA: 7.5 @Karpagam College of Engineering (KCE)<br>Coimbatore, Tamil Nadu
+                </h3>
             </div>
+            <div><a href="images/senthil resume.pdf" download class="btn btn2">Download CV</a></div>
         </div>
     </div>
 
@@ -38,116 +42,50 @@
         <div class="container">
             <div class="row">
                 <div class="about-col-1">
-                    <img src="images/me.png">
+                    <img src="images/my pfp.png" alt="Senthil">
                 </div>
                 <div class="about-col-2">
-                    <h1 class="sub-title">About Me!</h1>
+                    <h1 class="sub-title">About Me</h1>
                     <br>
-                    <p>Hi, I'm Rahul Prasad, a B.Tech graduate in Computer Science & Engineering (Artificial Intelligence & Machine Learning) from Brainware University with a CGPA of 8.94. I am passionate about solving real-world problems through technology and building impactful projects using Python, Web Development, and AI/ML concepts.<br>
+                    <p>Third-year Computer Science Engineering student at Karpagam College of Engineering passionate
+                        about building scalable web applications and solving complex problems through clean,
+                        maintainable code. Currently exploring System Design and Distributed Systems to build robust
+                        backend architectures. Actively learning Data Structures & Algorithms and solving problems daily
+                        on LeetCode/CodeChef.<br>
                         <br>
-                        I thrive on developing user-centric applications and constantly challenge myself to explore new
-                        opportunities for
-                        learning and innovation. My work ethic revolves around collaboration, attention to detail, and a
-                        drive to contribute to
-                        meaningful projects.<br>
+                        My journey started with competitive programming which sharpened my problem-solving skills, then
+                        evolved into web development where I fell in love with creating products that users interact
+                        with daily. Always eager to learn new technologies and contribute to meaningful projects.<br>
                         <br>
-                        When I'm not coding, you’ll find me brainstorming ideas for my next project, refining my skills,
-                        or collaborating with
-                        like-minded individuals. Let’s connect and turn ideas into impactful solutions!<br>
-                        <br>
+                        When I'm not coding, you'll find me exploring new tech stacks, participating in hackathons, or
+                        collaborating with like-minded individuals. Let's connect and build something amazing!
                     </p>
 
                     <div class="tab-titles">
                         <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
                         <p class="tab-links" onclick="opentab('education')">Education</p>
                     </div>
                     <div class="tab-contents active-tab" id="skills">
                         <ul>
-                            <li><span>Programming Languages</span><br>Python (Intermediate)<br>Java (Basic)<br>C
-                                Programming (Basic)</li>
-                            <li><span>Web Development</span><br>HTML, CSS & JavaScript<br>Responsive Design</li>
-                            <li><span>AI & Machine Learning</span><br>Machine Learning (TensorFlow basics)<br>
-                                AI Project Integration</li>
-                            <li><span>Database Management</span><br>SQL/MYSQL: Intermediate (skilled in writing queries,
-                                managing databases, and using joins and indexes)</li>
-                            <li><span>Tools & Platforms</span><br>Git & GitHub (Version Control)<br>IDEs: VS Code,
-                                IDLE (Python)</li>
+                            <li><span>Frontend</span><br>React, TypeScript, JavaScript (ES6+), HTML5 & CSS3, Tailwind
+                                CSS</li>
+                            <li><span>Backend</span><br>Node.js, Express.js, REST APIs, Authentication (JWT/OAuth)</li>
+                            <li><span>Database</span><br>MongoDB, MySQL, SQLite</li>
+                            <li><span>Tools & DevOps</span><br>Git & GitHub, Docker, Linux/Unix, VS Code, CI/CD (GitHub
+                                Actions), Postman</li>
+                            <li><span>Core CS</span><br>Data Structures & Algorithms, OOP, Operating Systems, Computer
+                                Networks, DBMS, System Design (Learning)</li>
+                            <li><span>Currently Learning</span><br>System Design, Kubernetes, DSA</li>
                         </ul>
-                    </div>
-                    <div class="tab-contents" id="experience">
-                        <ul>
-                            <li><span>April 2025</span><br>45-hour training program on Artificial Intelligence, Machine Learning & Deep Learning under the Intel Unnati Program @Brainware University</li>
-                            <li><span>January 2025</span><br>Python Developer Intern
-                                @CodeSoft (Virtual Internship)</li>
-                            <li><span>September 2024</span><br>Smart India Hackathon 2024 Participant @Brainware
-                                University</li>
-
                     </div>
                     <div class="tab-contents" id="education">
                         <ul>
-                            <li><span>August 2022 – July 2026</span><br>Bachelor of Technology in Computer Science &
-                                Engineering - AIML from Brainware University, Barasat, Kolkata.</li>
-                            <li><span>March 2022</span><br>Higher Secondary Certificate, Science from Kendriya Vidyalaya
-                                Panagarh.</li>
-                            <li><span>March 2020</span><br>Matriculation Certificate, Science from Kendriya Vidyalaya
-                                Panagarh.</li>
+                            <li><span>2024 – 2028</span><br>B.E Computer Science and Engineering, Karpagam College of
+                                Engineering (KCE), Coimbatore - CGPA: 7.5/10</li>
+                            <li><span>2022 – 2024</span><br>Higher Secondary, Metro Matric Higher Secondary School -
+                                72%, Computer Science (Physics, Chemistry, Math, English, Tamil)</li>
                         </ul>
                     </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div id="internship">
-        <div class="container">
-            <h1 class="sub-title">Internship & Hackathon Projects!</h1>
-            <div class="internship-list">
-                <div>
-                    <i class="fa-solid fa-square-root-variable"></i>
-                    <h2>Simple Calculator</h2>
-                    <p>A simple calculator that performs basic arithmetic operations such as addition, subtraction,
-                        multiplication, and
-                        division.<br>
-                        <br>
-                        This project, along with two others, was completed as part of the requirements
-                        of a virtual internship @CodSoft.
-                    </p>
-                    <a
-                        href="https://www.linkedin.com/posts/rahul-prasad04_python-tkinter-codsoft-activity-7287704276066291712-WlHi?utm_source=share&utm_medium=member_desktop">Learn
-                        more</a>
-                </div>
-                <div>
-                    <i class="fa-solid fa-table"></i>
-                    <h2>Password Generator</h2>
-                    <p>A tool to generate strong and secure passwords for users based on their preferences.<br>
-                        <br>
-                        This project, along with two others, was completed as part of the requirements
-                        of a virtual internship @CodSoft.<br><br> Watch out the demo video!
-                        <br>
-
-                    </p>
-                    <a href="https://drive.google.com/file/d/1t8Ku1DgzTyXM0hSyKixfKLYCuDeldIMK/view?usp=drivesdk">Click
-                        Here</a>
-                </div>
-                <div>
-                    <i class="fa-solid fa-laptop"></i>
-                    <br>
-                    <br>
-                    <h2>Tourdost</h2>
-                    <br>
-                    <p>Tourdost is a collaborative website designed to make travel planning easy and exciting.<br>
-                        <br>
-                        Developed
-                        during the Internal Hackathon 2024 (Smart India Hackathon 2024) alongside my amazing team of 6
-                        members from Brainware
-                        University .
-                        <br>
-
-                    </p>
-                    <a
-                        href="https://www.linkedin.com/posts/rahul-prasad04_participation-certificate-sih-2024-activity-7284922434556682240-3xV3?utm_source=share&utm_medium=member_desktop">Learn
-                        more</a>
                 </div>
             </div>
         </div>
@@ -155,50 +93,86 @@
 
     <div id="project">
         <div class="container">
-            <h1 class="sub-title">My Projects!</h1>
+            <h1 class="sub-title">My Projects</h1>
             <div class="work-list">
                 <div class="work">
-                    <img src="images/p1.jpg">
-                    <div class="layer">
-                        <h3>Check the Weather</h3>
-                        <p>A simple and responsive weather application that provides real-time weather updates and
-                            forecasts for any city worldwide.
-                        </p>
-                        <a href="https://rahul-prasad04.github.io/Check-the-weather/"><i
-                                class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/rahul-prasad04/Check-the-weather"><i
-                                class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/p2.jpg">
+                    <img src="images/tic atac toe.jpg" alt="Tic Tac Toe Game">
                     <div class="layer">
                         <h3>Tic Tac Toe Game</h3>
-                        <p>Tic Tac Toe is a simple and interactive game built using HTML, CSS, and JavaScript. This
-                            project demonstrates a classic
-                            gameplay experience where a single player competes against a basic AI opponent.
-                        </p>
-                        <a href="https://rahul-prasad04.github.io/Tic-Tac-Toe-Game/"><i
-                                class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/rahul-prasad04/Tic-Tac-Toe-Game"><i
+                        <p>Classic Tic Tac Toe game built using C language with AI opponent.</p>
+                        <a href="https://github.com/senthil0905/Tic-Tac-Toe" target="_blank"><i
                                 class="fa-brands fa-github"></i></a>
                     </div>
                 </div>
                 <div class="work">
-                    <img src="images/p3.jpg">
+                    <img src="images/tm.png" alt="Taskmate">
                     <div class="layer">
-                        <h3>Rock Paper Scissors Game</h3>
-                        <p>This is a graphical version of the classic "Rock, Paper, Scissors" game built using Python
-                            and the Tkinter library.
-                        </p>
-                        <a href="https://drive.google.com/file/d/1rj-mWw7bwIBPaTl163eLPRFElaRXRuJv/view?usp=drivesdk"><i
-                                class="fas fa-external-link-alt"></i></a>
-                        <a href="https://github.com/rahul-prasad04/Rock-Paper-Scissors-Game"><i
+                        <h3>Taskmate</h3>
+                        <p>An mobile application that helps you to track your daily tasks and habit and share Your
+                            progress with your friends.</p>
+                        <a href="https://github.com/senthil0905/TaskMate" target="_blank"><i
                                 class="fa-brands fa-github"></i></a>
                     </div>
                 </div>
             </div>
-            <a href="https://linktr.ee/rahul_projects" class="btn">See all Projects!</a>
+
+            <div class="currently-working">
+                <h2 class="sub-title">Currently Working On</h2>
+                <div class="work-list">
+                    <div class="work">
+                        <img src="images/cs.gif" alt="doctor's prescriptor">
+                        <div class="layer">
+                            <h3> doctor's prescriptor</h3>
+                            <p>Trying to create an AI model helps to find the medicine and helps you to identify what
+                                this medicine helps for .</p>
+                        </div>
+                    </div>
+                    <div class="work">
+                        <img src="images/cs.gif" alt="Hostel Management System">
+                        <div class="layer">
+                            <h1></h1>
+                            <h3>Hostel Management System</h3>
+                            <p>Complete hostel management with room allocation, fee tracking, and student records.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/senthil0905?tab=repositories" target="_blank" class="btn">See all Projects</a>
+        </div>
+    </div>
+
+    <div id="mobile-app">
+        <div class="container">
+            <h1 class="sub-title">Mobile App</h1>
+            <div class="mobile-app-card">
+                <div class="mobile-app-info">
+                    <img src="images/icon 2.png" alt="Taskmate Icon" class="mobile-app-icon">
+                    <div class="mobile-app-details">
+                        <h2>Taskmate</h2>
+                        <p class="mobile-app-tagline">Track tasks, build habits, share progress with friends</p>
+                        <div class="mobile-app-meta">
+                            <span><i class="fab fa-android"></i> Android APK</span>
+                            <span><i class="fas fa-download"></i> v1.0.0</span>
+                            <span><i class="fas fa-calendar"></i> Dec 2026</span>
+                        </div>
+                        <p class="mobile-app-description">Taskmate is a mobile application that helps you track your
+                            daily tasks and habits, and share your progress with friends. Built with React Native for
+                            Android.</p>
+                    </div>
+                </div>
+                <div class="mobile-app-download">
+                    <a href="images/taskmate-v1.0.0.apk" download class="btn btn-apk">
+                        <i class="fas fa-download"></i>
+                        <span>Download APK (v1.0.0)</i>
+                            <span class="apk-size">~70 MB</span>
+                    </a>
+                    <div class="mobile-app-links">
+                        <a href="https://github.com/senthil0905/TaskMate" target="_blank" class="mobile-app-link">
+                            <i class="fa-brands fa-github"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -206,20 +180,22 @@
         <div class="container">
             <div class="row">
                 <div class="contact-left">
-                    <h1 class="sub-title">Contact Me!</h1>
-                    <p><i class="fas fa-envelope"></i>rahulprasad0804@gmail.com</a></p>
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fas fa-envelope"></i> user.psenthil@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu</p>
                     <div class="social-icons">
-                        <a href="https://www.linkedin.com/in/rahul-prasad04"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.facebook.com/share/19VbaVfhzt/"><i class="fab fa-facebook"></i></a>
-                        <a href="https://x.com/Rahul_prasad04?t=JAIc6mxorkYMB89oMaPSDQ&s=09"><i
-                                class="fa-brands fa-square-x-twitter"></i></a>
-                        <a href="https://www.instagram.com/rahulprasad04"><i class="fab fa-instagram"></i></a>
-                        <a href="https://github.com/rahul-prasad04"><i class="fab fa-github"></i></a>
+                        <a href="https://github.com/senthil0905" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/senthilp13/" target="_blank"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://leetcode.com/u/senthil905/" target="_blank"><i
+                                class="fa-solid fa-code"></i></a>
+                        <a href="https://www.instagram.com/_____senthil_______/" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
                     </div>
-                    <a href="images/rahul-cv.pdf" download class="btn btn2">Download CV</a>
+
                 </div>
                 <div class="contact-right">
-                    <form name="submit-to-google-sheet">
+                    <form name="contact-form">
                         <input type="text" name="Name" placeholder="Your Name" required>
                         <input type="email" name="Email" placeholder="Your Email" required>
                         <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
@@ -233,21 +209,18 @@
                                 <div class="dot-spinner__dot"></div>
                                 <div class="dot-spinner__dot"></div>
                                 <div class="dot-spinner__dot"></div>
-                                <div class="dot-spinner__dot"></div>
                             </div>
                         </button>
-
                     </form>
                     <span id="msg"></span>
                 </div>
             </div>
         </div>
         <div class="copyright">
-            <p>Copyright © Rahul Prasad 2026. All rights reserved.</p>
+            <p>Copyright © Senthil 2025. All rights reserved.</p>
         </div>
     </div>
     <script>
-
         var tablinks = document.getElementsByClassName("tab-links");
         var tabcontents = document.getElementsByClassName("tab-contents");
 
@@ -261,11 +234,9 @@
             event.currentTarget.classList.add("active-link");
             document.getElementById(tabname).classList.add("active-tab");
         }
-
     </script>
 
     <script>
-
         var sidemeu = document.getElementById("sidemenu");
 
         function openmenu() {
@@ -274,33 +245,8 @@
         function closemenu() {
             sidemeu.style.right = "-200px";
         }
-
     </script>
-    <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbxkObhoJ44DtqVam0pu-M25lu4lFZVE0oAqfE_BFK7bQIOx6bOfdm9WW1VBkBQ4YsZrqg/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg = document.getElementById("msg")
-        const submitButton = form.querySelector('button[type="submit"]')
-
-        form.addEventListener('submit', e => {
-            e.preventDefault()
-            submitButton.classList.add('loading')
-            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-                .then(response => {
-                    msg.innerHTML = "Message sent successfully"
-                    setTimeout(function () {
-                        msg.innerHTML = ""
-                    }, 5000)
-                    form.reset()
-                    submitButton.classList.remove('loading')
-                })
-                .catch(error => {
-                    console.error('Error!', error.message)
-                    submitButton.classList.remove('loading')
-                })
-        })
-    </script>
+    <script src="script.js"></script>
 </body>
 
 </html>
-

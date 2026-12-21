@@ -1,105 +1,107 @@
-# 🌐 Rahul Prasad – Portfolio
+# 🌐 Senthil P – Developer Portfolio
 
-Welcome to my personal developer portfolio!
-This website showcases my projects, skills, and journey as a Computer Science student specializing in Artificial Intelligence and Machine Learning.
+Welcome to my personal developer portfolio! This website showcases my projects, skills, and journey as a Computer Science Engineering student passionate about building scalable web applications.
 
-🔗 **Live Portfolio:** https://rahul-prasad04.github.io/Portfolio/
+🔗 **Live Portfolio:** _add your Vercel URL here_
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Rahul Prasad**, a B.Tech CSE (AI & ML) student passionate about building real-world applications, solving problems, and exploring emerging technologies.
+Hi, I'm **Senthil**, a third-year B.E CSE student at Karpagam College of Engineering (KCE), Coimbatore — passionate about building scalable web applications and solving complex problems through clean, maintainable code.
 
-* 🎓 B.Tech in Computer Science (AI & ML)
-* 🤖 Interested in Artificial Intelligence, Machine Learning, and Software Development
-* 💡 Love building interactive and user-friendly applications
-* 🚀 Currently improving my development and AI skills
+* 🎓 B.E Computer Science and Engineering (2024 – 2028), KCE, Coimbatore — CGPA: 7.5/10
+* 💻 Interested in Full-Stack Web Development and System Design
+* 🧩 Active on LeetCode & CodeChef — solving DSA problems daily
+* 🚀 Currently exploring Distributed Systems, Kubernetes, and backend architectures
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+### 💻 Frontend
 
-* Python
-* Java
-* C
-* JavaScript
-* HTML
-* CSS
+* React, TypeScript, JavaScript (ES6+)
+* HTML5 & CSS3, Tailwind CSS
 
-### ⚙️ Tools & Technologies
+### ⚙️ Backend
 
-* Git & GitHub
-* Tkinter
-* Web Development
-* API Integration
+* Node.js, Express.js
+* REST APIs, Authentication (JWT/OAuth)
+
+### 🗄️ Database
+
+* MongoDB, MySQL, SQLite
+
+### 🔧 Tools & DevOps
+
+* Git & GitHub, Docker, Linux/Unix
+* CI/CD (GitHub Actions), Postman, VS Code
+
+### 📚 Core CS
+
+* Data Structures & Algorithms, OOP, Operating Systems
+* Computer Networks, DBMS, System Design (learning)
 
 ---
 
 ## 📂 Featured Projects
 
-### 🌦️ Weather Application
+### ❌⭕ Tic Tac Toe Game
 
-A web application that provides real-time weather information with city suggestions and UI mode toggle.
+A classic Tic Tac Toe game built in C with an AI opponent.
 
-👉 Features:
-
-* Real-time weather data
-* Search city suggestions
-* Dark & Light mode
+👉 [Source Code](https://github.com/senthil0905/Tic-Tac-Toe)
 
 ---
 
-### ❌⭕ Tic Tac Toe AI Game
+### 📱 TaskMate
 
-A browser-based Tic Tac Toe game where players compete against an AI opponent.
+A mobile application (React Native) that helps you track daily tasks and habits, and share your progress with friends. Android APK available on the portfolio site.
 
-👉 Features:
-
-* AI-based gameplay
-* Interactive UI
-* Turn-based logic
+👉 [Source Code](https://github.com/senthil0905/TaskMate)
 
 ---
 
-### ✊✋✌️ Rock Paper Scissors Game
+### 🚧 Currently Working On
 
-A GUI-based game built using Python Tkinter.
-
-👉 Features:
-
-* Dynamic themes
-* Score tracking
-* Reset functionality
+* **Doctor's Prescriptor** — an AI model to identify medicines and what they're used for
+* **Hostel Management System** — room allocation, fee tracking, and student records
 
 ---
 
-## 🌟 Portfolio Highlights
+## 🏗️ Architecture
 
-✔ Clean and responsive design
-✔ Showcases development projects
-✔ Demonstrates programming and problem-solving skills
-✔ Built to represent my technical journey
+| Layer | Tech | Host |
+| ----- | ---- | ---- |
+| Frontend | Vanilla HTML/CSS/JS | [Vercel](https://vercel.com) |
+| Backend | Node.js + Express | [Render](https://render.com) |
+| Contact form emails | Brevo Transactional API | — |
+
+The frontend calls `/api/contact`, which Vercel rewrites to the Express backend on Render. The backend validates the input and sends a notification email plus an auto-reply via Brevo.
 
 ---
 
-## 📈 Career Goals
+## 🚀 Running Locally
 
-I aim to work in roles related to:
+```bash
+# Install dependencies
+npm install
 
-* Software Development
-* AI / Machine Learning
-* DevOps / Backend Development
+# Start the server (serves the site + API on http://localhost:3001)
+BREVO_API_KEY=your_brevo_api_key npm start
+```
+
+Then open `http://localhost:3001`.
 
 ---
 
 ## 📬 Contact Me
 
-📧 Email: [rahulprasad0804@gmail.com](mailto:rahulprasad0804@gmail.com)
-💼 LinkedIn: https://www.linkedin.com/in/rahul-prasad04
-🐙 GitHub: https://github.com/rahul-prasad04
+📧 Email: [user.psenthil@gmail.com](mailto:user.psenthil@gmail.com)
+💼 LinkedIn: [linkedin.com/in/senthilp13](https://www.linkedin.com/in/senthilp13/)
+🐙 GitHub: [github.com/senthil0905](https://github.com/senthil0905)
+💻 LeetCode: [leetcode.com/u/senthil905](https://leetcode.com/u/senthil905/)
 
 ---
 
