@@ -480,6 +480,20 @@ nav ul li a:hover::after {
         height: 100px;
     }
     
+    .mobile-app-details {
+        width: 100%;
+        min-width: 0;
+    }
+    
+    .btn-apk {
+        padding: 14px 20px;
+        font-size: 15px;
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+    
     .mobile-app-download {
         min-width: 100%;
         width: 100%;
