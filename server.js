@@ -1,26 +1,30 @@
 const express = require('express');
 const path = require('path');
-// Node 18+ has native fetch globally, no import needed
 
 const app = express();
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 10000;
 
-// Brevo Configuration — API key must be provided via the BREVO_API_KEY environment variable
+// Brevo Configuration
 const BREVO_API_KEY = process.env.BREVO_API_KEY;
 const BREVO_API_URL = 'https://api.brevo.com/v3/smtp/email';
 
 // Email Configuration
 const EMAIL_CONFIG = {
   sender: {
-    name: 'Senthil Portfolio',
-    email: 'user.psenthil@gmail.com'  // Must be verified in Brevo
+    name: process.env.SENDER_NAME || 'Senthil Portfolio',
+    email: process.env.SENDER_EMAIL || 'user.psenthil@gmail.com'
   },
   recipient: {
-    email: 'senthilmtp2007@gmail.com',  // Where you receive notifications
-    name: 'Senthil'
+    email: process.env.RECIPIENT_EMAIL || 'senthilmtp2007@gmail.com',
+    name: process.env.RECIPIENT_NAME || 'Senthil'
   },
-  templateId: 1  // Your Brevo template ID
+  templateId: Number(process.env.BREVO_TEMPLATE_ID) || 1
 };
+
+// Validate required environment variables
+if (!process.env.BREVO_API_KEY) {
+  console.warn('⚠️  BREVO_API_KEY is not set — the contact form will not work!');
+}
 
 // Middleware
 app.use(express.json());
@@ -63,10 +67,10 @@ app.post('/api/contact', async (req, res) => {
 
   const basePayload = {
     sender: {
-      name: 'Senthil Portfolio',
-      email: 'user.psenthil@gmail.com'  // Must be verified sender in Brevo
+      name: EMAIL_CONFIG.sender.name,
+      email: EMAIL_CONFIG.sender.email
     },
-    templateId: Number(process.env.BREVO_TEMPLATE_ID) || 1,
+    templateId: EMAIL_CONFIG.templateId,
     params: {
       name: name,
       email: email,
@@ -79,8 +83,8 @@ app.post('/api/contact', async (req, res) => {
   const notifyPayload = {
     ...basePayload,
     to: [{
-      email: 'senthilmtp2007@gmail.com',  // Your email to receive notifications
-      name: 'Senthil'
+      email: EMAIL_CONFIG.recipient.email,
+      name: EMAIL_CONFIG.recipient.name
     }]
   };
 
@@ -91,7 +95,7 @@ app.post('/api/contact', async (req, res) => {
       email: email,  // User's email
       name: name
     }],
-    templateId: Number(process.env.BREVO_TEMPLATE_ID) || 1  // Use same template or create a separate auto-reply template
+    templateId: EMAIL_CONFIG.templateId
   };
 
   try {
